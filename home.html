@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSAE 104 Progress | Campus Notices</title>
+  <style>
+    :root {
+      --brand: #fdb71a;
+      --brand-dark: #111111;
+      --brand-soft: #fff3d1;
+      --surface: #ffffff;
+      --page: #faf8f3;
+      --text: #1f1f1f;
+      --border: #e5dfce;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+    }
+
+    header {
+      background: var(--brand-dark);
+      color: var(--brand);
+      border-bottom: 4px solid var(--brand);
+      padding: 24px 16px;
+    }
+    h1 { margin: 0; line-height: 1.2; }
+    .subtitle {
+      display: block;
+      font-size: 0.55em;
+      font-weight: 500;
+      color: white;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    main { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+
+    .weeks {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 1fr;
+      padding: 0;
+      list-style: none;
+    }
+
+    .week {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+    }
+    .week h2 { margin: 0 0 16px; }
+
+    .week a {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--brand);
+      color: var(--brand-dark);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+      padding: 10px 20px;
+    }
+    .week a:hover { background: #e0a000; }
+    .week a:focus { outline: 3px solid var(--brand-dark); }
+
+    @media (min-width: 600px) {
+      .weeks { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 960px) {
+      .weeks { grid-template-columns: repeat(4, 1fr); }
+      header { padding: 24px 32px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Artacho National High School <span class="subtitle">Campus Notices: Weekly Progress</span></h1>
+  </header>
+
+  <main>
+
+    <ul class="weeks">
+      <li class="week">
+        <h2>Week 1</h2>
+        <a href="week%201/index.html">View Week 1</a>
+      </li>
+
+      <li class="week">
+        <h2>Week 2</h2>
+        <a href="week%202/index.html">View Week 2</a>
+      </li>
+
+      <li class="week">
+        <h2>Week 3</h2>
+        <a href="week%203/index.html">View Week 3</a>
+      </li>
+
+      <li class="week">
+        <h2>Week 4</h2>
+        <a href="week%204/index.html">View Week 4</a>
+      </li>
+    </ul>
+  </main>
+
+</body>
+</html>

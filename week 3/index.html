@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Notices | Artacho National High School</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Artacho National High School <span class="subtitle">Campus Notices</span></h1>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#notices">Notices</a></li>
+        <li><a href="#deadlines">Deadlines</a></li>
+        <li><a href="#submit">Post a notice</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="notices">
+      <h2>Notices</h2>
+
+      <div class="notices">
+        <article class="notice">
+          <h2>Second Quarter Examinations</h2>
+          <p class="meta">
+            <time datetime="2026-12-01">1 December 2026</time> · <span class="tag">Academic</span>
+          </p>
+          <p>Exams begin on 14 December. Review your schedule, bring pens and pencils, and settle any clearances beforehand.</p>
+        </article>
+
+        <article class="notice">
+          <h2>Christmas Program and Class Parties</h2>
+          <p class="meta">
+            <time datetime="2026-12-02">2 December 2026</time> · <span class="tag">Event</span>
+          </p>
+          <p>The school Christmas program is on 18 December at the covered court. Each section is to prepare one presentation number.</p>
+        </article>
+
+        <article class="notice">
+          <h2>Card Distribution and Parent-Teacher Conference</h2>
+          <p class="meta">
+            <time datetime="2026-12-03">3 December 2026</time> · <span class="tag">General</span>
+          </p>
+          <p>Parents and guardians are invited to get report cards from advisers on 19 December. Please come on time.</p>
+        </article>
+
+        <article class="notice">
+          <h2>Science and Math Fair Registration</h2>
+          <p class="meta">
+            <time datetime="2026-12-04">4 December 2026</time> · <span class="tag">Academic</span>
+          </p>
+          <p>Interested students may sign up with their subject teachers. Entries should be submitted by 10 December.</p>
+        </article>
+
+        <article class="notice">
+          <h2>Supreme Student Government Meeting</h2>
+          <p class="meta">
+            <time datetime="2026-12-07">7 December 2026</time> · <span class="tag">General</span>
+          </p>
+          <p>All class officers must attend the SSG meeting on 8 December in the library to plan upcoming activities.</p>
+        </article>
+
+        <article class="notice">
+          <h2>Intramurals Practice Schedule</h2>
+          <p class="meta">
+            <time datetime="2026-12-08">8 December 2026</time> · <span class="tag">Event</span>
+          </p>
+          <p>Practice for each team runs 9 to 11 December after class. Please wear proper PE attire and follow your coach's schedule.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="submit">
+      <h2>Post a notice</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="title">Title</label><br>
+          <input type="text" id="title" name="title" required maxlength="100">
+        </p>
+        <p>
+          <label for="category">Category</label><br>
+          <select id="category" name="category">
+            <option value="academic">Academic</option>
+            <option value="event">Event</option>
+            <option value="general">General</option>
+          </select>
+        </p>
+        <p>
+          <label for="date">Date</label><br>
+          <input type="date" id="date" name="date">
+        </p>
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </p>
+        <p>
+          <label for="email">Your email</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <button type="submit">Post notice</button>
+      </form>
+    </section>
+  </main>
+
+  <aside>
+    <section id="deadlines">
+      <h2>Upcoming deadlines</h2>
+      <table>
+        <caption>Deadlines this month</caption>
+        <thead>
+          <tr><th scope="col">Activity</th><th scope="col">Date</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Science and Math Fair entries</td><td>10 December</td></tr>
+          <tr><td>Submission of project requirements</td><td>11 December</td></tr>
+          <tr><td>Clearance signing</td><td>16 December</td></tr>
+          <tr><td>Last day of classes before Christmas break</td><td>18 December</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </aside>
+
+  <footer>
+    <p>Artacho National High School</p>
+  </footer>
+</body>
+</html>
