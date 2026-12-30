@@ -1,0 +1,49 @@
+/* Login pages, themed to match Campus Notices (gold, black, white) */
+:root {
+  --brand: #fdb71a;
+  --brand-dark: #111111;
+  --brand-soft: #fff3d1;
+  --page: #faf8f3;
+  --border: #e5dfce;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--page);
+  color: #1f1f1f;
+}
+main {
+  width: min(26rem, 92vw);
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: 6px solid var(--brand);
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Splash page: black screen with gold text */
+.splash { background: var(--brand-dark); color: var(--brand); }
+.splash main { background: transparent; border: 0; }
+.splash p { color: #fff; }
+.bar { height: 8px; background: #333; border-radius: 4px; overflow: hidden; }
+.bar span { display: block; height: 100%; width: 0; background: var(--brand); animation: fill 2s linear forwards; }
+@keyframes fill { to { width: 100%; } }
+
+.btn { display: inline-block; padding: 0.6rem 1.2rem; margin: 0.3rem; border-radius: 8px; border: 2px solid var(--brand); background: var(--brand); color: var(--brand-dark); font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+.btn:hover { background: #e0a000; border-color: #e0a000; }
+.btn.alt { background: transparent; color: var(--brand-dark); border-color: var(--brand-dark); }
+.splash .btn.alt { color: var(--brand); border-color: var(--brand); }
+.splash .btn.alt:hover { background: #222; }
+
+form { text-align: left; display: grid; gap: 0.8rem; }
+label { display: grid; gap: 0.25rem; font-weight: 600; }
+input { padding: 0.55rem; font-size: 1rem; border: 1px solid #cfc7b0; border-radius: 6px; font: inherit; }
+input:focus { outline: 3px solid var(--brand-dark); }
+a { color: var(--brand-dark); }
+.error { color: #b3261e; min-height: 1.2em; margin: 0; }
+.ok { color: #1f6f43; min-height: 1.2em; margin: 0; }
